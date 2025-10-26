@@ -1,7 +1,7 @@
 <?php
-namespace App\Modules\Hewan\Dto;
+namespace App\Modules\TransaksiProduk\Dto;
 use App\Modules\TransaksiProduk\Requests\StoreTransaksiProdukRequest;
-use Carbon\carbon;
+use Carbon\Carbon;
 use phpDocumentor\Reflection\Types\Boolean;
 use Ramsey\Uuid\Type\Decimal;
 class UpdateTransaksiProdukDto

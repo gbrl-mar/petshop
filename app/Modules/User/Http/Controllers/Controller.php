@@ -1,8 +1,8 @@
 <?php
 
-namespace App\Http\Controllers;
+namespace App\Modules\User\Http\Controllers;
 
 abstract class Controller
 {
-    //
+    // Module base controller (user module)
 }

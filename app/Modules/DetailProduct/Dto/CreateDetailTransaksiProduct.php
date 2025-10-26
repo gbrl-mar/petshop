@@ -1,6 +1,7 @@
 <?php
 
-namespace App\Modules\DetailTransaksiProduk\Dto;
+namespace App\Modules\DetailProduct\Dto;
+
 use App\Modules\DetailProduct\Requests\StoreDetailTransaksiRequest;
 class CreateDetailTransaksiProduct
 {

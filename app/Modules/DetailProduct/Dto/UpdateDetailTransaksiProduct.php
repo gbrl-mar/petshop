@@ -1,9 +1,11 @@
 <?php
 
-namespace App\Modules\UpdateDetailProduk\Dto;
+namespace App\Modules\DetailProduct\Dto;
+
 use App\Modules\DetailProduct\Requests\UpdateDetailTransaksiRequest;
-use Carbon\carbon;
-class UpdateDetailTransaksiProduct{
+use Carbon\Carbon;
+class UpdateDetailTransaksiProduct
+{
 
     private function __construct(
         public readonly int $id_transaksi_produk,
@@ -17,7 +19,7 @@ class UpdateDetailTransaksiProduct{
       $this->sub_total = $sub_total;  
     }
 
-    public function formRequest(UpdateDetailTransaksiRequest $request): self{
+    public function fromRequest(UpdateDetailTransaksiRequest $request): self{
         return new self(
             $request->id_transaksi_produk,
             $request->id_produk,

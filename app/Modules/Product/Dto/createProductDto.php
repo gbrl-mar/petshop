@@ -1,6 +1,6 @@
 <?php
 namespace App\Modules\Product\Dto;
-class CreateProductDTO
+class CreateProductDto
 {
     public string $id_produk;
     public string $nama;

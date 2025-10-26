@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Modules\TransaksiProduk\Entities;
+namespace App\Modules\TransaksiProduk\Entitites;
 use App\Modules\DetailProduct\Entities\detailTransaksiProduct;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;

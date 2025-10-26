@@ -1,14 +1,16 @@
 <?php
 
-namespace App\Http\Controllers;
-use App\Modules\DetailProduct\Requests\StoreDetailTransaksi;
+namespace App\Modules\DetailProduct\Controllers;
+
+use App\Http\Controllers\Controller;
 use App\Modules\DetailProduct\Models\DetailProduct;
 use App\Modules\DetailProduct\Requests\StoreDetailTransaksiRequest;
 use App\Modules\DetailProduct\Requests\UpdateDetailTransaksiRequest;
 use App\Modules\DetailProduct\Services\DetailTransaksiServices;
-use App\Modules\DetailTransaksiProduk\Dto\CreateDetailTransaksiProduct;
+use App\Modules\DetailProduct\Dto\CreateDetailTransaksiProduct;
 
-class DetailTransaksiProductController extends Controller{
+class DetailTransaksiProductController extends Controller
+{
     public function __construct(protected DetailTransaksiServices $service){}
 
     public function index()

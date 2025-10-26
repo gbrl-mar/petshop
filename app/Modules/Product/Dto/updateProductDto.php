@@ -2,7 +2,7 @@
 
 namespace App\Modules\Product\Dto;
 
-class UpdateProductDTO
+class UpdateProductDto
 {
     public ?string $nama;
     public ?float $harga;

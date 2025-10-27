@@ -1,7 +1,7 @@
 <?php
 
 namespace App\Modules\Hewan\Repositories;
-
+use App\Modules\Customer\Models\Customer;
 use App\Modules\Hewan\Entities\Hewan;
 
 class HewanRepository

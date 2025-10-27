@@ -2,8 +2,10 @@
 
 namespace App\Modules\Hewan\Entities;
 
+use App\Modules\Customer\Entities\Customer;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+
 class Hewan extends Model
 {
     use HasFactory;

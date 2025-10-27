@@ -1,6 +1,6 @@
 <?php
-
-namespace App\Http\Controllers;
+namespace App\Modules\DetailProduct\Controllers;
+use App\Http\Controllers\Controller;
 use App\Modules\DetailProduct\Requests\StoreDetailTransaksi;
 use App\Modules\DetailProduct\Models\DetailProduct;
 use App\Modules\DetailProduct\Requests\StoreDetailTransaksiRequest;

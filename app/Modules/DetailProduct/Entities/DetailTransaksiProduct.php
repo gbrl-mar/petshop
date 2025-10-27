@@ -11,6 +11,7 @@ class DetailTransaksiProduct extends Model
     use HasFactory;
 
     protected $table = 'detail_transaksi_produk';
+    protected $primaryKey = 'id_detail_produk';
 
     protected $fillable = [
         'id_transaksi_produk',
@@ -22,7 +23,7 @@ class DetailTransaksiProduct extends Model
     
     public $timestamps = true;
 
-    public function product()
+    public function produk()
     {
         return $this->belongsTo(Product::class, 'id_produk');
     }

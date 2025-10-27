@@ -1,8 +1,13 @@
 <?php
 
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\File;
 
-Route::get('/user', function (Request $request) {
-    return $request->user();
-})->middleware('auth:sanctum');
+$modulesPath = base_path('app/Modules');
+
+foreach (File::directories($modulesPath) as $module) {
+    $routeFile = $module . '/Route/api.php';
+    if (File::exists($routeFile)) {
+        require $routeFile;
+    }
+}
+
